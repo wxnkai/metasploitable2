@@ -33,7 +33,7 @@ msf > search vsftpd 2.3.4
 
 ![nmap](assets/search.png)
 
-Metasploit identified the module: exploit/unix/ftp/vsftpd_234_backdoor.
+Metasploit identified the module: `exploit/unix/ftp/vsftpd_234_backdoor`.
 
 ## 3.0 Exploitation
 The appropriate exploit module was selected and configured to target the vulnerable FTP server.
@@ -68,7 +68,7 @@ The exploitation of this vulnerability has a **Critical** impact. By simply send
 # Remediation Advice
 
 ### 1.0 Patch/Upgrade
-Immediately upgrade the vsftpd service to a newer, secure version (v3.0.0 or higher) that does not contain the malicious backdoor.
+Immediately upgrade the vsftpd service to a newer, secure version (`v3.0.0` or higher) that does not contain the malicious backdoor.
 
 ### 2.0 Service Review
 If FTP is not required for business operations, disable the service entirely to reduce the attack surface.
