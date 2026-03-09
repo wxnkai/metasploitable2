@@ -1,0 +1,8 @@
+# Penetration Testing / Metasploit Temp Files
+*.log
+*.pcap
+*.cap
+*.msf4/
+*.nmap
+*.gnmap
+*.xml
